@@ -1,0 +1,19 @@
+            DO WHAT THE FUCK YOU WANT TO PUBLIC LICENSE
+                    Version 2, December 2004
+
+ Copyright (C) 2026 Daniel Woods
+
+ Everyone is permitted to copy and distribute verbatim or modified
+ copies of this license document, and changing it is allowed as long
+ as the name is changed.
+
+            DO WHAT THE FUCK YOU WANT TO PUBLIC LICENSE
+   TERMS AND CONDITIONS FOR COPYING, DISTRIBUTION AND MODIFICATION
+
+  0. You just DO WHAT THE FUCK YOU WANT TO.
+
+---
+Third-Party Attributions (subject to their respective upstream terms):
+- Tokenizer vocabulary derived from LiquidAI/LFM3-1.7B-Base (Liquid AI).
+- Architecture implements MiniMax Sparse Attention 2 (MSA2, Lai et al., 2026).
+- Optimizer implements Dense Rail-Safe Aurora / NorMuon (Dewulf et al., 2026; Li et al., 2025).

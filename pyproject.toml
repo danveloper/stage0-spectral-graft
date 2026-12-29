@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stage0-spectral-graft"
+version = "0.1.0"
+description = "Closed-form Stage-0 cross-model latent subspace grafting for randomly initialized LLMs."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "WTFPL"}
+authors = [{name = "Daniel Woods"}]
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.11",
+    "torch>=2.3",
+    "safetensors>=0.4",
+]
+
+[project.optional-dependencies]
+hf = [
+    "transformers>=4.46",
+    "huggingface_hub>=0.26",
+    "tokenizers>=0.20",
+    "accelerate>=0.34",
+]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["stage0_graft*"]

@@ -1,0 +1,145 @@
+{
+  "preset": "1b_lfm3",
+  "config": {
+    "vocab_size": 128000,
+    "d_model": 2048,
+    "n_layers": 16,
+    "n_heads": 16,
+    "d_head": 128,
+    "d_rotary": 32,
+    "n_kv_heads": 4,
+    "n_index_heads": 8,
+    "d_index": 128,
+    "d_index_rotary": 32,
+    "block_size": 16,
+    "top_k_blocks": 128,
+    "pool_window": 4,
+    "lookahead": 2,
+    "d_mlp": 5632,
+    "rope_base": 1000000.0,
+    "norm_eps": 1e-05,
+    "init_std": 0.02
+  },
+  "tokenizer": "LiquidAI/LFM3-1.7B-Base",
+  "special_tokens": {
+    "bos": 124894,
+    "eot": 124895,
+    "im_start": 124899,
+    "im_end": 124900,
+    "think_start": 124901,
+    "think_end": 124902
+  },
+  "r_fit": 512,
+  "rank": 288,
+  "donors": [
+    {
+      "key": "lfm3_17b",
+      "hf": "LiquidAI/LFM3-1.7B-Base",
+      "d_model": 2048,
+      "n_layers_raw": 24,
+      "lg_cos": 1.0
+    },
+    {
+      "key": "qwen38_27b",
+      "hf": "Qwen/Qwen3.8-27B",
+      "d_model": 5120,
+      "n_layers_raw": 64,
+      "lg_cos": 1.00001
+    },
+    {
+      "key": "muse_30b",
+      "hf": "meta-models/Muse-Glimmer-1.5-30B",
+      "d_model": 6656,
+      "n_layers_raw": 52,
+      "lg_cos": 0.99156
+    },
+    {
+      "key": "cascade3_30b",
+      "hf": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "d_model": 2688,
+      "n_layers_raw": 52,
+      "lg_cos": 1.0
+    }
+  ],
+  "ceiling_nll": 6.0763,
+  "ceiling_ppl": 435.42,
+  "shared_var_pct": 75.76,
+  "readout_gain": 0.8606,
+  "step0_val_sanity": {
+    "fp32": {
+      "nll": 8.9563,
+      "ppl": 7756.65
+    },
+    "bf16": {
+      "nll": 8.9441,
+      "ppl": 7662.32
+    }
+  },
+  "layer_metrics": [
+    {
+      "layer": 0,
+      "val_cos": 0.8533
+    },
+    {
+      "layer": 1,
+      "val_cos": 0.7904
+    },
+    {
+      "layer": 2,
+      "val_cos": 0.7374
+    },
+    {
+      "layer": 3,
+      "val_cos": 0.693
+    },
+    {
+      "layer": 4,
+      "val_cos": 0.6608
+    },
+    {
+      "layer": 5,
+      "val_cos": 0.6337
+    },
+    {
+      "layer": 6,
+      "val_cos": 0.6111
+    },
+    {
+      "layer": 7,
+      "val_cos": 0.5979
+    },
+    {
+      "layer": 8,
+      "val_cos": 0.5817
+    },
+    {
+      "layer": 9,
+      "val_cos": 0.5645
+    },
+    {
+      "layer": 10,
+      "val_cos": 0.5542
+    },
+    {
+      "layer": 11,
+      "val_cos": 0.5332
+    },
+    {
+      "layer": 12,
+      "val_cos": 0.5168
+    },
+    {
+      "layer": 13,
+      "val_cos": 0.4955
+    },
+    {
+      "layer": 14,
+      "val_cos": 0.5021
+    },
+    {
+      "layer": 15,
+      "val_cos": 0.6296
+    }
+  ],
+  "elapsed_s": 282.2
+}

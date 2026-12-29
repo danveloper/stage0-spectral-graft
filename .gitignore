@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.safetensors
+*.npz
+*.pt
+*.egg-info/
+.pytest_cache/
+.DS_Store
+checkpoints/
+build/
+dist/
